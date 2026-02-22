@@ -1,0 +1,11 @@
+{
+  "name": "openclaw-start",
+  "description": "检查 OpenClaw 和钉钉状态，并在需要时启动 OpenClaw 网关。支持中文界面。",
+  "version": "1.0.0",
+  "author": {
+    "name": "GoodVFX",
+    "url": "https://github.com/GoodVFX"
+  },
+  "keywords": ["openclaw", "dingtalk", "gateway", "网关", "钉钉"],
+  "skills": ["openclaw-start"]
+}
